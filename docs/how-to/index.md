@@ -10,7 +10,7 @@ Installation of Kiri on Ubuntu
 :titlesonly:
 :maxdepth: 1
 
-Install Kiri <install-kiri>
+install-kiri
 ```
 
 ## Start a Kubernetes cluster with Kiri
@@ -19,5 +19,9 @@ Install Kiri <install-kiri>
 :titlesonly:
 :maxdepth: 1
 
-How to run Kubernetes locally with Kiri <run-k8s-with-kiri>
+run-k8s-with-kiri
 ```
+
+## Orchestrating container local processes
+
+You can orchestrate a set of local processes for your containers to be ran in kiri k8s as an organized set using {external+pebble:doc}`index`

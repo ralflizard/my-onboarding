@@ -4,7 +4,6 @@ myst:
     description: How-to install and interact with a local Kubernetes cluster using Kiri container runtime.
 ---
 
-
 # How to run Kubernetes locally with Kiri
 
 Kiri can run a Kubernetes (k8s) cluster locally with one node in one container with [k3s](https://k3s.io/).
