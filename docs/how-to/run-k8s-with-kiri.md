@@ -62,7 +62,7 @@ Now test it's connection to kiri k8s.
 kubectl get namespace
 ```
 
-For more information on how to manage your kiri k8s cluster with kubectl see the official [kubectl reference documention](https://kubernetes.io/docs/reference/kubectl/)
+For more information on how to manage your kiri k8s cluster with kubectl see the official [kubectl reference documentation](https://kubernetes.io/docs/reference/kubectl/)
 
 ## Stop the cluster
 

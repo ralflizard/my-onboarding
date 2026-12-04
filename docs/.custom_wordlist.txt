@@ -85,3 +85,5 @@ Diátaxis
 preconfigured
 venv
 rtd
+Kiri
+kubectl
